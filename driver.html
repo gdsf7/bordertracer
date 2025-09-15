@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>BorderTrace Co-Pilot</title>
+    <link rel="stylesheet" href="driver-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+
+    <div class="mobile-container">
+        <header>
+            <div class="logo">
+                <span class="material-icons-outlined">local_shipping</span>
+                <h1>BorderTrace Co-Pilot</h1>
+            </div>
+            <div class="user-info">
+                <span>João Silva</span>
+                <span class="material-icons-outlined">account_circle</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="card" id="border-status-card">
+                <div class="card-header">
+                    <span class="material-icons-outlined">gite</span>
+                    <div>
+                        <h2>Fronteira São Borja</h2>
+                        <p>Status em Tempo Real</p>
+                    </div>
+                    <div class="status-light yellow" id="border-status-light"></div>
+                </div>
+                <div class="card-body">
+                    <p class="label">Tempo Médio de Espera</p>
+                    <h3 id="wait-time">~ 2h 30min</h3>
+                </div>
+            </div>
+
+            <div class="card my-truck-card">
+                <div class="card-header">
+                    <span class="material-icons-outlined">rv_hookup</span>
+                    <div>
+                        <h2>Meu Status (ABC-1234)</h2>
+                        <p id="my-status-text">Aguardando entrada na fila</p>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="label">Tempo na Fila</p>
+                    <h3 id="time-in-queue">--:--:--</h3>
+                </div>
+            </div>
+            
+            <div class="action-buttons-container">
+                <button id="check-in-btn" class="action-btn check-in">
+                    <span class="material-icons-outlined">login</span>
+                    Entrei na Fila
+                </button>
+                <button id="check-out-btn" class="action-btn check-out" disabled>
+                    <span class="material-icons-outlined">logout</span>
+                    Fui Liberado
+                </button>
+            </div>
+
+            <div class="document-wallet">
+                 <button id="docs-btn">
+                    <span class="material-icons-outlined">folder</span>
+                    Ver Documentos da Viagem
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="docs-modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Documentos Digitais</h3>
+                <button id="close-modal-btn" class="close-btn">
+                    <span class="material-icons-outlined">close</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <ul>
+                    <li>
+                        <span class="material-icons-outlined doc-icon">description</span>
+                        <div class="doc-info">
+                            <p>Nota Fiscal (NFe)</p>
+                            <span>NF-e_456789.pdf</span>
+                        </div>
+                         <span class="material-icons-outlined status-icon green">check_circle</span>
+                    </li>
+                    <li>
+                        <span class="material-icons-outlined doc-icon">description</span>
+                        <div class="doc-info">
+                            <p>Conhecimento de Transporte (CTe)</p>
+                            <span>CTe_123456.pdf</span>
+                        </div>
+                        <span class="material-icons-outlined status-icon green">check_circle</span>
+                    </li>
+                     <li>
+                        <span class="material-icons-outlined doc-icon">description</span>
+                        <div class="doc-info">
+                            <p>MIC/DTA</p>
+                            <span>MIC_DTA_789.pdf</span>
+                        </div>
+                        <span class="material-icons-outlined status-icon yellow">pending</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="driver-script.js"></script>
+</html>
