@@ -1,0 +1,400 @@
+:root {
+    --bg-color: #F8F9FA;
+    --card-bg: #FFFFFF;
+    --primary-text: #212529;
+    --secondary-text: #6C757D;
+    --border-color: #E9ECEF;
+    --primary-blue: #0D6EFD;
+    --blue-bg: #E7F1FF;
+    --yellow: #FFC107;
+    --yellow-bg: #FFF8E1;
+    --red: #DC3545;
+    --red-bg: #F8D7DA;
+    --green: #198754;
+    --green-bg: #D1E7DD;
+    --orange: #FD7E14;
+    --orange-bg: #FFF3E0;
+    --font-family: 'Inter', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    color: var(--primary-text);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1400px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo .material-icons-outlined {
+    font-size: 36px;
+    color: var(--primary-blue);
+    margin-right: 10px;
+}
+
+header .logo-text h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+header .logo-text p {
+    font-size: 12px;
+    color: var(--secondary-text);
+}
+
+header .header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .header-right .material-icons-outlined {
+    color: var(--secondary-text);
+    cursor: pointer;
+    position: relative;
+}
+
+header .notification::after {
+    content: '3';
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--red);
+    color: white;
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .user-profile {
+    display: flex;
+    align-items: center;
+    text-align: right;
+}
+
+header .user-profile p {
+    font-size: 14px;
+    line-height: 1.3;
+}
+
+header .user-profile span {
+    font-size: 12px;
+    color: var(--secondary-text);
+}
+
+header .user-profile .account-icon {
+    font-size: 40px;
+    margin-left: 10px;
+    color: var(--primary-text);
+}
+
+
+/* Main Dashboard */
+main {
+    padding: 20px 0;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.dashboard-header h2 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.dashboard-header p {
+    color: var(--secondary-text);
+}
+
+.dashboard-filters {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--green);
+    border-radius: 50%;
+}
+
+.location-tag {
+    background-color: var(--card-bg);
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+}
+
+/* Summary Cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.card-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-icon .material-icons-outlined { font-size: 20px; }
+.card-icon.yellow { background-color: var(--yellow-bg); color: var(--yellow); }
+.card-icon.blue { background-color: var(--blue-bg); color: var(--primary-blue); }
+.card-icon.red { background-color: var(--red-bg); color: var(--red); }
+.card-icon.orange { background-color: var(--orange-bg); color: var(--orange); }
+
+.card p {
+    color: var(--secondary-text);
+    font-size: 14px;
+}
+
+.card h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.tab-link {
+    flex: 1;
+    padding: 12px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--secondary-text);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.tab-link .material-icons-outlined { font-size: 18px; }
+
+.tab-link:hover {
+    background-color: var(--bg-color);
+}
+
+.tab-link.active {
+    background-color: var(--primary-blue);
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.tab-content {
+    display: none;
+}
+
+/* Border Status Tab */
+.content-grid {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: 20px;
+}
+
+.main-panel, .quick-actions-panel, .active-fleet-panel, .documents-panel, .cost-panel {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.panel-header .yellow-icon {
+    font-size: 28px;
+    color: var(--yellow);
+    background-color: var(--yellow-bg);
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.panel-header h3 { font-size: 18px; }
+.panel-header p { font-size: 14px; color: var(--secondary-text); }
+.panel-header .status-badge {
+    margin-left: auto;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+.status-badge.moderate { background-color: var(--yellow-bg); color: var(--yellow); }
+
+.wait-time-details {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+.wait-label { font-size: 14px; color: var(--secondary-text); }
+.wait-value { font-size: 48px; font-weight: 600; margin: 5px 0; }
+.wait-avg-label { font-size: 14px; color: var(--secondary-text); }
+.progress-bar-container { width: 100%; background-color: var(--border-color); border-radius: 4px; height: 8px; margin-top: 10px; }
+.progress-bar { height: 100%; background-color: var(--primary-blue); border-radius: 4px; }
+
+.queue-details { display: flex; gap: 40px; padding: 20px 0; }
+.queue-details p { color: var(--secondary-text); }
+.queue-details h3 { display: flex; align-items: center; gap: 8px; font-size: 20px; }
+.queue-details .material-icons-outlined { color: var(--primary-blue); }
+
+.panel-footer { display: flex; justify-content: space-between; align-items: center; color: var(--secondary-text); font-size: 14px; padding-top: 20px; border-top: 1px solid var(--border-color); }
+.panel-footer p { display: flex; align-items: center; gap: 5px; }
+.refresh-btn { background: none; border: 1px solid var(--border-color); border-radius: 6px; padding: 8px 12px; cursor: pointer; display: flex; align-items: center; gap: 5px; }
+
+
+.quick-actions-panel h3 { font-size: 18px; margin-bottom: 5px; }
+.quick-actions-panel p { color: var(--secondary-text); margin-bottom: 20px; }
+.quick-actions-panel ul { list-style: none; }
+.quick-actions-panel button { width: 100%; text-align: left; background: none; border: 1px solid var(--border-color); border-radius: 6px; padding: 12px; margin-bottom: 10px; cursor: pointer; display: flex; align-items: center; gap: 10px; font-size: 14px; font-family: var(--font-family); }
+
+/* Fleet Tab */
+.fleet-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.fleet-status-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    position: relative;
+}
+.fleet-status-card p { color: var(--secondary-text); }
+.fleet-status-card h3 { font-size: 28px; }
+.fleet-status-card .material-icons-outlined {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+}
+.fleet-status-card .yellow { color: var(--yellow); }
+.fleet-status-card .blue { color: var(--primary-blue); }
+.fleet-status-card .green { color: var(--green); }
+
+.active-fleet-panel .panel-header { align-items: flex-start; }
+.view-map-btn { margin-left: auto; background: none; border: 1px solid var(--border-color); border-radius: 6px; padding: 8px 12px; cursor: pointer; display: flex; align-items: center; gap: 5px; }
+
+.truck-card { display: flex; align-items: center; gap: 15px; padding: 15px; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 15px; }
+.truck-icon { width: 40px; height: 40px; min-width: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+.truck-icon.yellow { background-color: var(--yellow-bg); color: var(--yellow); }
+.truck-icon.blue { background-color: var(--blue-bg); color: var(--primary-blue); }
+
+.truck-info h4 { font-size: 16px; margin-bottom: 5px; }
+.shipment-id { font-weight: 400; color: var(--secondary-text); margin-left: 8px; }
+.truck-info p { color: var(--secondary-text); }
+.cargo { background-color: var(--bg-color); padding: 2px 6px; border-radius: 4px; font-size: 12px; margin-left: 8px; }
+
+.truck-timing { margin-left: auto; text-align: right; color: var(--secondary-text); font-size: 14px; }
+
+.status-badge.waiting { background-color: var(--yellow-bg); color: var(--yellow); margin-left: 20px; }
+.status-badge.inspection { background-color: var(--blue-bg); color: var(--primary-blue); margin-left: 20px; }
+
+/* Documents Tab */
+.documents-panel h3 { font-size: 18px; }
+.documents-panel p { color: var(--secondary-text); margin-bottom: 20px; }
+.document-controls { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+.document-controls label { font-size: 14px; }
+#truck-select { padding: 10px; border-radius: 6px; border: 1px solid var(--border-color); flex-grow: 1; }
+.new-shipment-btn { background-color: var(--primary-blue); color: white; border: none; padding: 10px 15px; border-radius: 6px; display: flex; align-items: center; gap: 5px; cursor: pointer; }
+
+.document-tabs { display: flex; border-bottom: 1px solid var(--border-color); margin-bottom: 20px; }
+.doc-tab-link { background: none; border: none; padding: 10px 15px; cursor: pointer; color: var(--secondary-text); border-bottom: 2px solid transparent; }
+.doc-tab-link.active { color: var(--primary-blue); border-bottom-color: var(--primary-blue); }
+
+.document-list { background-color: var(--bg-color); padding: 20px; border-radius: 8px; }
+.document-header { margin-bottom: 20px; }
+.document-item { display: flex; align-items: center; gap: 15px; background-color: var(--card-bg); padding: 15px; border-radius: 8px; border: 1px solid var(--border-color); }
+.doc-icon { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; }
+.green-bg { background-color: var(--green); }
+.doc-info { flex-grow: 1; }
+.doc-info h5 { font-size: 16px; margin-bottom: 5px; }
+.doc-required { font-size: 12px; background-color: var(--red-bg); color: var(--red); padding: 2px 6px; border-radius: 4px; }
+.doc-info p { color: var(--secondary-text); font-size: 12px; }
+
+.doc-status { display: flex; align-items: center; gap: 15px; }
+.status-approved { color: var(--green); font-weight: 500; }
+.doc-status .material-icons-outlined { color: var(--secondary-text); cursor: pointer; }
+
+/* Cost Analysis Tab */
+.cost-panel { margin-bottom: 20px; }
+.cost-panel:last-child { margin-bottom: 0; }
+.cost-panel h3 { font-size: 18px; }
+.cost-panel p { color: var(--secondary-text); margin-bottom: 20px; }
+
+.cost-inputs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 20px; }
+.input-group { display: flex; flex-direction: column; }
+.input-group label { font-size: 14px; margin-bottom: 5px; }
+.input-group input { padding: 10px; border: 1px solid var(--border-color); border-radius: 6px; font-size: 16px; }
+.input-group span { font-size: 12px; color: var(--secondary-text); margin-top: 5px; }
+
+.cost-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.save-btn { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 6px; padding: 10px 15px; cursor: pointer; display: flex; align-items: center; gap: 5px; }
+.update-btn { background-color: var(--primary-blue); color: white; border: none; border-radius: 6px; padding: 10px 15px; cursor: pointer; }
+
+.cost-impact-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
