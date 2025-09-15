@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Customs Digital Checkpoint</title>
+    <title>Ponto de Controle Digital da Alfândega</title>
     <link rel="stylesheet" href="customs-style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
@@ -15,11 +15,11 @@
                 <span class="material-icons-outlined">gite</span>
                 <div class="logo-text">
                     <h1>BorderTrace</h1>
-                    <p>Customs Control</p>
+                    <p>Controle Aduaneiro</p>
                 </div>
             </div>
             <div class="user-profile">
-                <p>Agent #582<br><span>São Borja Customs</span></p>
+                <p>Agente #582<br><span>Alfândega de São Borja</span></p>
                 <span class="material-icons-outlined account-icon">security</span>
             </div>
         </header>
@@ -27,28 +27,28 @@
         <main>
             <div class="checkpoint-interface">
                 <div class="search-panel">
-                    <h2>Digital Checkpoint</h2>
-                    <p>Enter truck license plate to retrieve shipment data.</p>
+                    <h2>Ponto de Controle Digital</h2>
+                    <p>Digite a placa do caminhão para buscar os dados do embarque.</p>
                     <form id="search-form">
                         <span class="material-icons-outlined">search</span>
-                        <input type="text" id="plate-input" placeholder="e.g., ABC-1234" autocomplete="off">
-                        <button type="submit">Retrieve</button>
+                        <input type="text" id="plate-input" placeholder="ex., ABC-1234" autocomplete="off">
+                        <button type="submit">Buscar</button>
                     </form>
                 </div>
 
                 <div class="truck-display-panel" id="truck-display">
                     <div class="initial-message" id="initial-message">
                         <span class="material-icons-outlined">search_off</span>
-                        <p>Waiting for license plate input...</p>
-                        <span>Data for approaching trucks will appear here.</span>
+                        <p>Aguardando a digitação da placa...</p>
+                        <span>Os dados dos caminhões que se aproximam aparecerão aqui.</span>
                     </div>
                     </div>
             </div>
 
             <div class="activity-log">
-                <h3><span class="material-icons-outlined">history</span> Recently Processed</h3>
+                <h3><span class="material-icons-outlined">history</span> Processados Recentemente</h3>
                 <ul id="activity-list">
-                    <li class="placeholder">No activity yet.</li>
+                    <li class="placeholder">Nenhuma atividade ainda.</li>
                 </ul>
             </div>
         </main>

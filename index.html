@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Border Operations Dashboard</title>
+    <title>Painel de Operações de Fronteira</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
@@ -15,14 +15,14 @@
                 <span class="material-icons-outlined">local_shipping</span>
                 <div class="logo-text">
                     <h1>BorderTrace</h1>
-                    <p>Logistics Platform</p>
+                    <p>Plataforma de Logística</p>
                 </div>
             </div>
             <div class="header-right">
                 <span class="material-icons-outlined notification">notifications</span>
                 <span class="material-icons-outlined">settings</span>
                 <div class="user-profile">
-                    <p>TransLog Brasil<br><span>Fleet Manager</span></p>
+                    <p>TransLog Brasil<br><span>Gerente de Frota</span></p>
                     <span class="material-icons-outlined account-icon">account_circle</span>
                 </div>
             </div>
@@ -31,12 +31,12 @@
         <main>
             <div class="dashboard-header">
                 <div>
-                    <h2>Border Operations Dashboard</h2>
-                    <p>Real-time visibility into cross-border logistics operations</p>
+                    <h2>Painel de Operações de Fronteira</h2>
+                    <p>Visibilidade em tempo real das operações logísticas transfronteiriças</p>
                 </div>
                 <div class="dashboard-filters">
-                    <span class="live-dot"></span> Live Data
-                    <span class="location-tag">São Borja Border</span>
+                    <span class="live-dot"></span> Dados ao Vivo
+                    <span class="location-tag">Fronteira São Borja</span>
                 </div>
             </div>
 
@@ -44,28 +44,28 @@
                 <div class="card">
                     <div class="card-icon yellow"><span class="material-icons-outlined">hourglass_empty</span></div>
                     <div>
-                        <p>Border Status</p>
-                        <h3>2.5 hours</h3>
+                        <p>Status da Fronteira</p>
+                        <h3>2,5 horas</h3>
                     </div>
                 </div>
                 <div class="card">
                     <div class="card-icon blue"><span class="material-icons-outlined">local_shipping</span></div>
                     <div>
-                        <p>Active Fleet</p>
+                        <p>Frota Ativa</p>
                         <h3>8</h3>
                     </div>
                 </div>
                 <div class="card">
                     <div class="card-icon red"><span class="material-icons-outlined">attach_money</span></div>
                     <div>
-                        <p>Waiting Costs</p>
-                        <h3>$1,280</h3>
+                        <p>Custos de Espera</p>
+                        <h3>$1.280</h3>
                     </div>
                 </div>
                 <div class="card">
                     <div class="card-icon orange"><span class="material-icons-outlined">groups</span></div>
                     <div>
-                        <p>In Queue</p>
+                        <p>Na Fila</p>
                         <h3>23</h3>
                     </div>
                 </div>
@@ -73,16 +73,16 @@
 
             <div class="tabs">
                 <button class="tab-link active" onclick="openTab(event, 'BorderStatus')">
-                    <span class="material-icons-outlined">warning</span> Border Status
+                    <span class="material-icons-outlined">warning</span> Status da Fronteira
                 </button>
                 <button class="tab-link" onclick="openTab(event, 'Fleet')">
-                    <span class="material-icons-outlined">rv_hookup</span> Fleet
+                    <span class="material-icons-outlined">rv_hookup</span> Frota
                 </button>
                 <button class="tab-link" onclick="openTab(event, 'Documents')">
-                    <span class="material-icons-outlined">description</span> Documents
+                    <span class="material-icons-outlined">description</span> Documentos
                 </button>
                 <button class="tab-link" onclick="openTab(event, 'CostAnalysis')">
-                    <span class="material-icons-outlined">monetization_on</span> Cost Analysis
+                    <span class="material-icons-outlined">monetization_on</span> Análise de Custos
                 </button>
             </div>
 
@@ -92,42 +92,42 @@
                         <div class="panel-header">
                             <span class="material-icons-outlined yellow-icon">watch_later</span>
                             <div>
-                                <h3>São Borja Border Crossing</h3>
-                                <p>Brazil - Argentina</p>
+                                <h3>Travessia da Fronteira de São Borja</h3>
+                                <p>Brasil - Argentina</p>
                             </div>
-                            <span class="status-badge moderate">Moderate Delays</span>
+                            <span class="status-badge moderate">Atrasos Moderados</span>
                         </div>
                         <div class="wait-time-details">
-                            <p class="wait-label">Current Wait Time</p>
-                            <p class="wait-value">2.5 hours</p>
-                            <p class="wait-avg-label">Above average wait times expected</p>
+                            <p class="wait-label">Tempo de Espera Atual</p>
+                            <p class="wait-value">2,5 horas</p>
+                            <p class="wait-avg-label">Previsão de tempo de espera acima da média</p>
                             <div class="progress-bar-container">
                                 <div class="progress-bar" style="width: 70%;"></div>
                             </div>
                         </div>
                         <div class="queue-details">
                             <div>
-                                <p>Trucks in Queue</p>
+                                <p>Caminhões na Fila</p>
                                 <h3><span class="material-icons-outlined">groups</span> 23</h3>
                             </div>
                             <div>
-                                <p>Average Clearance</p>
-                                <h3><span class="material-icons-outlined">trending_up</span> 4.2 hours</h3>
+                                <p>Liberação Média</p>
+                                <h3><span class="material-icons-outlined">trending_up</span> 4,2 horas</h3>
                             </div>
                         </div>
                          <div class="panel-footer">
-                            <p><span class="material-icons-outlined">update</span> Updated 2 minutes ago</p>
-                            <button class="refresh-btn"><span class="material-icons-outlined">refresh</span> Refresh Data</button>
+                            <p><span class="material-icons-outlined">update</span> Atualizado há 2 minutos</p>
+                            <button class="refresh-btn"><span class="material-icons-outlined">refresh</span> Atualizar Dados</button>
                         </div>
                     </div>
                     <div class="quick-actions-panel">
-                        <h3>Quick Actions</h3>
-                        <p>Manage your border operations</p>
+                        <h3>Ações Rápidas</h3>
+                        <p>Gerencie suas operações de fronteira</p>
                         <ul>
-                            <li><button><span class="material-icons-outlined">alarm</span> Set Alert Threshold</button></li>
-                            <li><button><span class="material-icons-outlined">location_searching</span> Track New Truck</button></li>
-                            <li><button><span class="material-icons-outlined">map</span> View Border Map</button></li>
-                            <li><button><span class="material-icons-outlined">analytics</span> Analytics Report</button></li>
+                            <li><button><span class="material-icons-outlined">alarm</span> Definir Limite de Alerta</button></li>
+                            <li><button><span class="material-icons-outlined">location_searching</span> Rastrear Novo Caminhão</button></li>
+                            <li><button><span class="material-icons-outlined">map</span> Ver Mapa da Fronteira</button></li>
+                            <li><button><span class="material-icons-outlined">analytics</span> Relatório Analítico</button></li>
                         </ul>
                     </div>
                 </div>
@@ -136,56 +136,56 @@
             <div id="Fleet" class="tab-content">
                  <div class="fleet-summary">
                     <div class="fleet-status-card">
-                        <p>Waiting</p>
+                        <p>Aguardando</p>
                         <h3>3</h3>
                         <span class="material-icons-outlined yellow">hourglass_empty</span>
                     </div>
                     <div class="fleet-status-card">
-                        <p>In Process</p>
+                        <p>Em Processo</p>
                         <h3>2</h3>
                         <span class="material-icons-outlined blue">sync_problem</span>
                     </div>
                     <div class="fleet-status-card">
-                        <p>Cleared</p>
+                        <p>Liberado</p>
                         <h3>3</h3>
                         <span class="material-icons-outlined green">check_circle</span>
                     </div>
                     <div class="fleet-status-card">
-                        <p>Total Fleet</p>
+                        <p>Frota Total</p>
                         <h3>8</h3>
                         <span class="material-icons-outlined">local_shipping</span>
                     </div>
                  </div>
                  <div class="active-fleet-panel">
                     <div class="panel-header">
-                        <h3>Active Fleet</h3>
-                        <p>Real-time tracking of trucks at São Borja border crossing</p>
-                        <button class="view-map-btn"><span class="material-icons-outlined">map</span> View on Map</button>
+                        <h3>Frota Ativa</h3>
+                        <p>Rastreamento em tempo real de caminhões na travessia de São Borja</p>
+                        <button class="view-map-btn"><span class="material-icons-outlined">map</span> Ver no Mapa</button>
                     </div>
                     <div class="truck-list">
                         <div class="truck-card">
                             <div class="truck-icon yellow"><span class="material-icons-outlined">watch_later</span></div>
                             <div class="truck-info">
                                 <h4>ABC-1234 <span class="shipment-id">BRA-2024-001</span></h4>
-                                <p>João Silva <span class="cargo">Electronics</span></p>
+                                <p>João Silva <span class="cargo">Eletrônicos</span></p>
                             </div>
                             <div class="truck-timing">
-                                <p>Entry: 14:30</p>
-                                <p>Est. Clear: 16:45</p>
+                                <p>Entrada: 14:30</p>
+                                <p>Lib. Estimada: 16:45</p>
                             </div>
-                            <span class="status-badge waiting">Waiting in Queue</span>
+                            <span class="status-badge waiting">Aguardando na Fila</span>
                         </div>
                         <div class="truck-card">
                             <div class="truck-icon blue"><span class="material-icons-outlined">sync_problem</span></div>
                             <div class="truck-info">
                                 <h4>DEF-5678 <span class="shipment-id">BRA-2024-002</span></h4>
-                                <p>Maria Santos <span class="cargo">Textiles</span></p>
+                                <p>Maria Santos <span class="cargo">Têxteis</span></p>
                             </div>
                             <div class="truck-timing">
-                                <p>Entry: 13:15</p>
-                                <p>Est. Clear: 15:30</p>
+                                <p>Entrada: 13:15</p>
+                                <p>Lib. Estimada: 15:30</p>
                             </div>
-                            <span class="status-badge inspection">Under Inspection</span>
+                            <span class="status-badge inspection">Em Inspeção</span>
                         </div>
                     </div>
                  </div>
@@ -193,32 +193,32 @@
 
             <div id="Documents" class="tab-content">
                 <div class="documents-panel">
-                    <h3>Document Management</h3>
-                    <p>Manage shipping documents for border crossing compliance</p>
+                    <h3>Gerenciamento de Documentos</h3>
+                    <p>Gerencie documentos de embarque para conformidade na fronteira</p>
                     <div class="document-controls">
-                        <label for="truck-select">Select Truck:</label>
+                        <label for="truck-select">Selecione o Caminhão:</label>
                         <select id="truck-select">
                             <option value="abc-1234">ABC-1234 - João Silva</option>
                         </select>
-                        <button class="new-shipment-btn"><span class="material-icons-outlined">add</span> New Shipment</button>
+                        <button class="new-shipment-btn"><span class="material-icons-outlined">add</span> Novo Embarque</button>
                     </div>
                     <div class="document-tabs">
-                        <button class="doc-tab-link active">Document Checklist</button>
-                        <button class="doc-tab-link">Upload Documents</button>
+                        <button class="doc-tab-link active">Checklist de Documentos</button>
+                        <button class="doc-tab-link">Enviar Documentos</button>
                     </div>
                     <div class="document-list">
                         <div class="document-header">
-                            <h4>Document Status - BRA-2024-001</h4>
-                            <p>Track the approval status of all required documents</p>
+                            <h4>Status do Documento - BRA-2024-001</h4>
+                            <p>Acompanhe o status de aprovação de todos os documentos necessários</p>
                         </div>
                         <div class="document-item">
                             <div class="doc-icon green-bg"><span class="material-icons-outlined">check</span></div>
                             <div class="doc-info">
-                                <h5>Commercial Invoice <span class="doc-required">Required</span></h5>
-                                <p>Uploaded: 2024-01-15 • Size: 245 KB</p>
+                                <h5>Fatura Comercial <span class="doc-required">Obrigatório</span></h5>
+                                <p>Enviado: 15/01/2024 • Tamanho: 245 KB</p>
                             </div>
                             <div class="doc-status">
-                                <span class="status-approved">Approved</span>
+                                <span class="status-approved">Aprovado</span>
                                 <span class="material-icons-outlined">visibility</span>
                                 <span class="material-icons-outlined">more_vert</span>
                             </div>
@@ -229,38 +229,38 @@
 
             <div id="CostAnalysis" class="tab-content">
                 <div class="cost-panel">
-                    <h3>Cost Configuration</h3>
-                    <p>Configure your fleet's operational costs to calculate delay impact</p>
+                    <h3>Configuração de Custos</h3>
+                    <p>Configure os custos operacionais da sua frota para calcular o impacto dos atrasos</p>
                     <div class="cost-inputs">
                         <div class="input-group">
-                            <label for="vehicle-rate">Vehicle Hourly Rate (USD)</label>
+                            <label for="vehicle-rate">Valor por Hora do Veículo (USD)</label>
                             <input type="text" id="vehicle-rate" value="75">
-                            <span>Base operational cost per hour</span>
+                            <span>Custo operacional base por hora</span>
                         </div>
                         <div class="input-group">
-                            <label for="fuel-cost">Fuel Cost per Hour (USD)</label>
+                            <label for="fuel-cost">Custo de Combustível por Hora (USD)</label>
                             <input type="text" id="fuel-cost" value="45">
-                             <span>Idle fuel consumption cost</span>
+                             <span>Custo de consumo de combustível ocioso</span>
                         </div>
                         <div class="input-group">
-                            <label for="driver-wage">Driver Wage per Hour (USD)</label>
+                            <label for="driver-wage">Salário do Motorista por Hora (USD)</label>
                             <input type="text" id="driver-wage" value="25">
-                            <span>Driver hourly compensation</span>
+                            <span>Remuneração do motorista por hora</span>
                         </div>
                     </div>
                     <div class="cost-actions">
-                         <button class="save-btn"><span class="material-icons-outlined">save</span> Save Configuration</button>
-                        <button class="update-btn">Update Calculations</button>
+                         <button class="save-btn"><span class="material-icons-outlined">save</span> Salvar Configuração</button>
+                        <button class="update-btn">Atualizar Cálculos</button>
                     </div>
                 </div>
                 <div class="cost-impact-panels">
                     <div class="cost-panel">
-                        <h3>Current Delay Impact</h3>
-                        <p>Real-time financial impact of border delays</p>
+                        <h3>Impacto Atual do Atraso</h3>
+                        <p>Impacto financeiro em tempo real dos atrasos na fronteira</p>
                     </div>
                      <div class="cost-panel">
-                        <h3>Potential Savings</h3>
-                        <p>Estimated savings with optimized operations</p>
+                        <h3>Economia Potencial</h3>
+                        <p>Economia estimada com operações otimizadas</p>
                     </div>
                 </div>
             </div>
